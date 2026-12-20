@@ -36,6 +36,56 @@ Managing a job search across spreadsheets, email, and personal notes makes it ea
 
 The frontend keeps its JWT in `sessionStorage` and attaches it to protected API requests. The current backend returns JWTs in JSON and does not issue HttpOnly cookies, so the token is accessible to same-origin JavaScript and is not protected from an XSS vulnerability.
 
+## Application Screenshots
+
+### Account access
+
+**Sign up**
+
+![JobTrack sign-up page](screenshots/signup-page.png.png)
+
+**Sign in**
+
+![JobTrack sign-in page](screenshots/signin-page.png.png)
+
+### Dashboard
+
+**Application dashboard**
+
+![JobTrack application dashboard](screenshots/dashboard.png.png)
+
+**Dashboard statistics**
+
+![JobTrack dashboard statistics](screenshots/dashboard-statistics.png.png)
+
+**Job applications list**
+
+![JobTrack job applications list](screenshots/job-applications-list.png.png)
+
+### Application management
+
+**Add a job application**
+
+![Add job application form](screenshots/add-job-application.png.png)
+
+**Edit a job application**
+
+![Edit job application form](screenshots/edit-job-application.png.png)
+
+**Delete confirmation**
+
+![Delete job application confirmation](screenshots/delete-job-application.png.png)
+
+### Search and filters
+
+**Search by company or role**
+
+![Job application search results](screenshots/search.png.png)
+
+**Filter applications by status**
+
+![Job application status filter](screenshots/filter.png.png)
+
 ## Project structure
 
 ```text

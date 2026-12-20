@@ -42,49 +42,61 @@ The frontend keeps its JWT in `sessionStorage` and attaches it to protected API 
 
 **Sign up**
 
-![JobTrack sign-up page](screenshots/signup-page.png.png)
+![Sign up page](screenshots/signup-page.png)
 
 **Sign in**
 
-![JobTrack sign-in page](screenshots/signin-page.png.png)
+![Sign in page](screenshots/signin-page.png)
 
 ### Dashboard
 
 **Application dashboard**
 
-![JobTrack application dashboard](screenshots/dashboard.png.png)
+![Application dashboard](screenshots/dashboard.png)
+
+**Dashboard alternate capture**
+
+![Alternate dashboard capture](screenshots/dashboard1.png)
 
 **Dashboard statistics**
 
-![JobTrack dashboard statistics](screenshots/dashboard-statistics.png.png)
+![Dashboard statistics](screenshots/dashboard-statistics.png)
 
 **Job applications list**
 
-![JobTrack job applications list](screenshots/job-applications-list.png.png)
+![Job applications list](screenshots/job-applications-list.png)
 
 ### Application management
 
 **Add a job application**
 
-![Add job application form](screenshots/add-job-application.png.png)
+![Add job application](screenshots/add-job-application.png)
 
 **Edit a job application**
 
-![Edit job application form](screenshots/edit-job-application.png.png)
+![Edit job application](screenshots/edit-job-application.png)
 
 **Delete confirmation**
 
-![Delete job application confirmation](screenshots/delete-job-application.png.png)
+![Delete job application confirmation](screenshots/delete-job-application.png)
 
 ### Search and filters
 
 **Search by company or role**
 
-![Job application search results](screenshots/search.png.png)
+![Search applications](screenshots/search.png)
 
 **Filter applications by status**
 
-![Job application status filter](screenshots/filter.png.png)
+![Status filter](screenshots/filter.png)
+
+**Additional status filter captures**
+
+![Status filter capture 2](screenshots/filter(2).png)
+
+![Status filter capture 3](screenshots/filter(3).png)
+
+![Status filter capture 4](screenshots/filter(4).png)
 
 ## Project structure
 
